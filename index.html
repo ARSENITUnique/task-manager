@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Менеджер задач — Динамическое веб-приложение</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <h1>📋 Менеджер задач</h1>
+        <p class="subtitle">Динамическое веб-приложение на JavaScript DOM</p>
+
+        <form id="task-form" class="task-form">
+            <input type="text" id="task-input" placeholder="Введите новую задачу..." autocomplete="off">
+            <button type="submit">Добавить</button>
+        </form>
+
+        <div class="stats">
+            <span>Всего: <b id="stat-total">0</b></span>
+            <span>Активных: <b id="stat-active">0</b></span>
+            <span>Выполнено: <b id="stat-done">0</b></span>
+        </div>
+
+        <div class="filters">
+            <button class="filter active" data-filter="all">Все</button>
+            <button class="filter" data-filter="active">Активные</button>
+            <button class="filter" data-filter="done">Выполненные</button>
+        </div>
+
+        <ul id="task-list" class="task-list"></ul>
+        <p id="empty-state" class="empty-state visible">Список задач пуст. Добавьте первую задачу!</p>
+
+        <button id="clear-done" class="clear-done">Очистить выполненные</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
